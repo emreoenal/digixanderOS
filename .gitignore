@@ -1,0 +1,13 @@
+binary/
+cache/
+chroot/
+local/
+*.iso
+*.contents
+*.files
+*.packages
+binary.modified_timestamps
+.build/
+
+chroot.packages.install
+chroot.packages.live
